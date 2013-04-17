@@ -12,11 +12,13 @@ directory.
 
 # Configuring hippo project deployment in an external tomcat:
 
-### maven config: 
+### Maven config: 
 Make sure below setting is not active (**Use maven output directories**). see also: [http://youtrack.jetbrains.com/issue/IDEA-103616](http://youtrack.jetbrains.com/issue/IDEA-103616)
 
 ![project settings](https://github.com/machak/intellij-hippo-shared-lib/raw/master/screenshots/maven-settings.png)
-### project config: 
+
+### Project config: 
+Change output directories of exploded artifacts, e.g. below is example of hippo-site artifact: 
 ![project settings](https://github.com/machak/intellij-hippo-shared-lib/raw/master/screenshots/project-artifact-settings.png)
 
 ## plugin config:
