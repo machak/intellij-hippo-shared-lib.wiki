@@ -1,1 +1,5 @@
-Welcome to the intellij-hippo-shared-lib wiki!
+Screenshots:
+
+![app settings](application-settings.png)
+
+![project settings](project-settings.png)
