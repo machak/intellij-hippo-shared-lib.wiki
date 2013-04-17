@@ -1,5 +1,14 @@
-Screenshots:
+## Configuring hippo project deployment in an external tomcat:
 
-![app settings](application-settings.png)
+### maven config:
+![project settings](screenshots/maven-settings.png)
+### project config: 
+![project settings](screenshots/project-artifact-settings.png)
 
-![project settings](project-settings.png)
+## plugin config:
+
+### Application wide setting(s):
+![app settings](screenshots/application-settings.png)
+
+### Project setting(s) (override of above, application wide settings):
+![project settings](screenshots/project-settings.png)
