@@ -1,7 +1,7 @@
 ## Configuring hippo project deployment in an external tomcat:
 
 ### maven config:
-![project settings](/screenshots/maven-settings.png)
+![project settings](machak/intellij-hippo-shared-lib/screenshots/maven-settings.png)
 ### project config: 
 ![project settings](screenshots/project-artifact-settings.png)
 
