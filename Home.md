@@ -1,7 +1,7 @@
-# Install plugin
+
+## Install plugin
 
 Download: 
-
 [https://github.com/machak/intellij-hippo-shared-lib/blob/master/hippo-shared-libs.jar](https://github.com/machak/intellij-hippo-shared-lib/blob/master/hippo-shared-libs.jar)
  and drop it into **"~/.IntelliJIdea/config/plugins"**
 directory.
