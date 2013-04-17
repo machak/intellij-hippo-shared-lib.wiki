@@ -1,0 +1,1 @@
+Welcome to the intellij-hippo-shared-lib wiki!
