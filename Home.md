@@ -11,8 +11,11 @@ directory.
 ***
 
 ## Auto export setup (version 1.0.3):
-```
+In version 1.0.3 you can choose to create "project root file". That is a file called *hippo_project_directory.txt* which contains path to project root. This is only important if you need to use auto export option. 
 
+hippo_project_directory.txt file is created within tomcat/bin folder and you'll need to add below script snippet to catalina.sh file to be able to use it (windows version coming soon).
+
+```
 if [ ! -f hippo_project_directory.txt ]; then
     echo "hippo_project_directory.txt not found, please create it yourself or use Hippo SHared libs intellij plugin"
 else 
