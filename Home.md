@@ -10,6 +10,27 @@ directory.
 
 ***
 
+## Auto export setup (version 1.0.3):
+```
+
+if [ ! -f hippo_project_directory.txt ]; then
+    echo "hippo_project_directory.txt not found, please create it yourself or use Hippo SHared libs intellij plugin"
+else 
+	PROJECT_DIR=$(cat hippo_project_directory.txt)
+fi
+
+if [ -z "$PROJECT_DIR" ]; then	
+	echo "Project directory empty or not set"
+fi
+
+CATALINA_OPTS="${CATALINA_OPTS}  -Dproject.basedir=${PROJECT_DIR}"
+
+echo "############### USING PROJECT DIRECTORY ###############"
+echo "# ${PROJECT_DIR}"
+echo "#######################################################"
+
+```
+
 # Configuring hippo project deployment in an external tomcat:
 
 ### Maven config: 
